@@ -1,1 +1,2 @@
-백엔드
+# 요구사항 분석
+- [Link](https://miro.com/welcomeonboard/MUFGQ0ZNSGZpNGxCYlV5RTgxZ1ZaV0NwclZ4alFTWkp1YjNteFdLM3R2V0xHaWJKbElBWFQ3eWRoaXFiZXBzOXwzNDU4NzY0NTI2MDM4MTEzNjI5?share_link_id=517182437516)
