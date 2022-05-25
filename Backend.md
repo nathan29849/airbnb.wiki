@@ -5,3 +5,9 @@
 <img width="80%" alt="image" src="https://user-images.githubusercontent.com/67811880/169971662-eb01d667-7375-4c14-a499-72ba36006cf7.png">
 <img width="80%" alt="Screen Shot 2022-05-24 at 4 17 07 PM" src="https://user-images.githubusercontent.com/57708971/169971865-ad1a7809-c510-4be0-b876-e7b138bd34cf.png">
 <img width="80%" alt="Screen Shot 2022-05-24 at 4 17 14 PM" src="https://user-images.githubusercontent.com/57708971/169971895-012ddf19-6523-42e6-a75d-aef3375300a8.png">
+
+---
+
+# 도메인 모델
+
+<img width="70%" alt="image" src="https://user-images.githubusercontent.com/67811880/170185882-32af9acc-5509-42ed-98c7-f49bbbdf622d.png">
