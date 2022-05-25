@@ -18,4 +18,4 @@
 # Schema 모델
 
 - [Link](https://drive.google.com/file/d/1Bm4MkgqyEKRRGDAbnskY26hwBY8TF7BY/view?usp=sharing)
-<img width="70%" alt="image" src="https://user-images.githubusercontent.com/67811880/170213281-49af52b7-c2b8-4ad3-aaba-21ed3ab97a5e.png">
+<img width="80%" alt="image" src="https://user-images.githubusercontent.com/67811880/170219151-20e8788f-8faa-4d0a-97ae-dfea1718939d.png">
