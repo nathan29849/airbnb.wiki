@@ -9,5 +9,7 @@
 ---
 
 # 도메인 모델
+- [Link](https://miro.com/app/board/uXjVOyC1kZQ=/?share_link_id=302948242360)
 
 <img width="70%" alt="image" src="https://user-images.githubusercontent.com/67811880/170185882-32af9acc-5509-42ed-98c7-f49bbbdf622d.png">
+<img width="70%" alt="image" src="https://user-images.githubusercontent.com/67811880/170186168-797ce5ec-b4d0-4fae-a4ab-cec163ca7a63.png">
