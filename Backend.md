@@ -11,8 +11,10 @@
 # 도메인 모델
 - [Link](https://miro.com/app/board/uXjVOyC1kZQ=/?share_link_id=302948242360)
 
-<img width="70%" alt="image" src="https://user-images.githubusercontent.com/67811880/170217871-49844da1-8ce5-47d9-9009-05bf7d0a32cc.png">
-<img width="70%" alt="image" src="https://user-images.githubusercontent.com/67811880/170218301-9d5899a1-5664-4cf3-8a9d-e6e215bead90.png">
+<img width="70%" alt="image" src="https://user-images.githubusercontent.com/67811880/170450975-19405a8f-6bab-46c8-b45b-d182e1a54191.png">
+<img width="70%" alt="image" src="https://user-images.githubusercontent.com/67811880/170451088-3a05a6cb-b8cb-4518-9c68-fa86fa05665c.png">
+
+
 ---
 
 # Schema 모델
