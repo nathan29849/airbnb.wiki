@@ -20,4 +20,5 @@
 # Schema 모델
 
 - [Link](https://drive.google.com/file/d/1Bm4MkgqyEKRRGDAbnskY26hwBY8TF7BY/view?usp=sharing)
-<img width="80%" alt="image" src="https://user-images.githubusercontent.com/67811880/170219151-20e8788f-8faa-4d0a-97ae-dfea1718939d.png">
+<img width="80%" alt="Screen Shot 2022-05-26 at 5 36 21 PM" src="https://user-images.githubusercontent.com/57708971/170451560-c6fd89c6-4b3c-4a10-a398-d8505a50d460.png">
+
