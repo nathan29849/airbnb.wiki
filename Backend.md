@@ -11,7 +11,7 @@
 # 도메인 모델
 - [Link](https://miro.com/app/board/uXjVOyC1kZQ=/?share_link_id=302948242360)
 
-<img width="844" alt="Screen Shot 2022-05-27 at 2 03 28 PM" src="https://user-images.githubusercontent.com/57708971/170632866-bd2cedce-c589-4010-99e8-b4ee557c59fb.png">
+<img width="70%" alt="Screen Shot 2022-05-27 at 2 03 28 PM" src="https://user-images.githubusercontent.com/57708971/170632866-bd2cedce-c589-4010-99e8-b4ee557c59fb.png">
 <img width="70%" alt="Screen Shot 2022-05-27 at 1 44 04 PM" src="https://user-images.githubusercontent.com/57708971/170630701-57f09b2d-913a-42fe-bf75-7b86fb61d455.png">
 
 
@@ -20,6 +20,7 @@
 # Schema 모델
 
 - [Link](https://drive.google.com/file/d/1Bm4MkgqyEKRRGDAbnskY26hwBY8TF7BY/view?usp=sharing)
-<img width="80%" alt="Screen Shot 2022-05-26 at 5 38 03 PM" src="https://user-images.githubusercontent.com/57708971/170451720-be825e60-99ad-4764-9f43-c5fa3ed9963c.png">
+<img width="787" alt="Screen Shot 2022-05-27 at 2 04 45 PM" src="https://user-images.githubusercontent.com/57708971/170632992-74618b38-c838-4da2-bc74-1fd4f47766c0.png">
+
 
 
