@@ -22,5 +22,17 @@
 - [Link](https://drive.google.com/file/d/1Bm4MkgqyEKRRGDAbnskY26hwBY8TF7BY/view?usp=sharing)
 <img width="787" alt="Screen Shot 2022-05-27 at 2 04 45 PM" src="https://user-images.githubusercontent.com/57708971/170632992-74618b38-c838-4da2-bc74-1fd4f47766c0.png">
 
+---
+
+# AWS Server Architecture
+![image](https://user-images.githubusercontent.com/67811880/171018676-6de1db0e-257e-40f2-ae90-f38de63fded5.png)
+
+- VPC 구성
+    - 단일 AZ, 멀티 노드 구조
+    - Public Subnet
+        - NAT instance, Bastion instance, EC2(WebServer)
+    - Private Subnet
+        - EC2(MySQL)
+        - EC2(WebApplicationServer : SpringBoot)
 
 
