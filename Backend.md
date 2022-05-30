@@ -25,7 +25,7 @@
 ---
 
 # AWS Server Architecture
-![image](https://user-images.githubusercontent.com/67811880/171018676-6de1db0e-257e-40f2-ae90-f38de63fded5.png)
+![image](https://user-images.githubusercontent.com/67811880/171035811-4ce0725b-1a1e-481f-8aa6-2bb40a9e416c.png)
 
 - VPC 구성
     - 단일 AZ, 멀티 노드 구조
