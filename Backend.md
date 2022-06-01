@@ -24,10 +24,10 @@
 
 ---
 
-# AWS Server Architecture
-![image](https://user-images.githubusercontent.com/67811880/171035811-4ce0725b-1a1e-481f-8aa6-2bb40a9e416c.png)
+# AWS Server Architecture (3계층 아키텍쳐)
+<img width="800" alt="image" src="https://user-images.githubusercontent.com/67811880/171330273-f39b389a-a068-475f-8c0c-98ce2e1e1118.png">
 
-- VPC 구성
+- VPC 구성 
     - 단일 AZ, 멀티 노드 구조
     - Public Subnet
         - NAT instance, Bastion instance, EC2(WebServer)
