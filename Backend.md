@@ -12,7 +12,7 @@
 - [Link](https://miro.com/app/board/uXjVOyC1kZQ=/?share_link_id=302948242360)
 
 <img width="70%" alt="Screen Shot 2022-05-27 at 2 03 28 PM" src="https://user-images.githubusercontent.com/57708971/170632866-bd2cedce-c589-4010-99e8-b4ee557c59fb.png">
-<img width="70%" alt="Screen Shot 2022-05-27 at 1 44 04 PM" src="https://user-images.githubusercontent.com/57708971/170630701-57f09b2d-913a-42fe-bf75-7b86fb61d455.png">
+<img width="70%" alt="image" src="https://user-images.githubusercontent.com/67811880/171335538-5dac6935-259b-4398-b845-e9292a8bf235.png">
 
 
 ---
