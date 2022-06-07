@@ -11,9 +11,8 @@
 # 도메인 모델
 - [Link](https://miro.com/app/board/uXjVOyC1kZQ=/?share_link_id=302948242360)
 
-<img width="70%" alt="Screen Shot 2022-05-27 at 2 03 28 PM" src="https://user-images.githubusercontent.com/57708971/170632866-bd2cedce-c589-4010-99e8-b4ee557c59fb.png">
-<img width="100%" alt="image" src="https://user-images.githubusercontent.com/67811880/171335538-5dac6935-259b-4398-b845-e9292a8bf235.png">
-
+<img width="100%" alt="image" src="https://user-images.githubusercontent.com/67811880/172293939-a3a2731e-061a-461a-a326-0d378bcbc06f.png">
+<img width="100%" alt="image" src="https://user-images.githubusercontent.com/67811880/172293893-381fa3a9-6e36-49d0-924a-547c064bd2f7.png">
 
 ---
 
