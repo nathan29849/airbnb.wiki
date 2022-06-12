@@ -34,4 +34,16 @@
         - EC2(MySQL)
         - EC2(WebApplicationServer : SpringBoot)
 
+---
+
+# GitHub OAuth Flow
+
+## Web Flow
+
+![GitHubOAuthFlow 001](https://user-images.githubusercontent.com/67811880/173226369-6c1ec971-8f7b-415f-a6a8-88516d00977f.jpeg)
+
+
+## Device Flow 
+
+![GitHubOAuthFlow 002](https://user-images.githubusercontent.com/67811880/173226375-5279b6df-f2e6-4f8a-bd52-57b2bca859e6.jpeg)
 
